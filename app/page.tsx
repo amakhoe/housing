@@ -54,13 +54,13 @@ export default function Home() {
             </div>
             <div className="flex flex-col leading-none">
               <span className="font-bold text-lg tracking-widest text-[#111111]">NEXARCH</span>
-              <span className="text-[10px] tracking-[0.25em] text-gray-500 uppercase">Architects</span>
+              <span className="text-[10px] tracking-[0.25em] text-gray-500 uppercase">Arquitetos</span>
             </div>
           </a>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
-            {["Home", "About", "Projects", "Services", "Process", "Contact"].map((item) => (
+            {["Início", "Sobre", "Projetos", "Serviços", "Processo", "Contato"].map((item) => (
               <a key={item} href={`#${item.toLowerCase()}`} className="text-[#111111] hover:text-[#7c5e43] transition-colors relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[#7c5e43] hover:after:w-full after:transition-all">
                 {item}
               </a>
@@ -70,7 +70,7 @@ export default function Home() {
           {/* Desktop CTA */}
           <div className="hidden md:block">
             <button className="bg-[#111111] text-white text-xs font-semibold tracking-widest px-6 py-3 uppercase hover:bg-[#7c5e43] transition-colors duration-300">
-              Get In Touch
+              Entre em Contato
             </button>
           </div>
 
@@ -87,7 +87,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             className="md:hidden absolute top-20 left-0 right-0 bg-white border-b border-gray-200 px-6 py-6 flex flex-col gap-4 text-center shadow-lg"
           >
-            {["Home", "About", "Projects", "Services", "Process", "Contact"].map((item) => (
+            {["Início", "Sobre", "Projetos", "Serviços", "Processo", "Contato"].map((item) => (
               <a 
                 key={item} 
                 href={`#${item.toLowerCase()}`} 
@@ -98,7 +98,7 @@ export default function Home() {
               </a>
             ))}
             <button className="bg-[#111111] text-white text-xs font-semibold tracking-widest px-6 py-3 uppercase mt-2">
-              Get In Touch
+              Entre em Contato
             </button>
           </motion.div>
         )}
@@ -111,8 +111,8 @@ export default function Home() {
       <section id="about" className="py-24 bg-[#fcfbfa]">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
-            <span className="text-xs uppercase tracking-[0.3em] text-gray-400 font-bold block mb-3">Our Approach</span>
-            <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Design. Plan. Build. Perfect.</h2>
+            <span className="text-xs uppercase tracking-[0.3em] text-gray-400 font-bold block mb-3">Nossa Abordagem</span>
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Projetar. Planejar. Construir. Aperfeiçoar.</h2>
             <div className="w-12 h-[2px] bg-[#7c5e43] mx-auto mt-4" />
           </div>
 
@@ -124,10 +124,10 @@ export default function Home() {
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border border-gray-200/60 bg-white shadow-sm"
           >
             {[
-              { icon: Lightbulb, title: "Thoughtful Design", desc: "We blend creativity and functionality to craft spaces tailored to your vision." },
-              { icon: Compass, title: "Smart Planning", desc: "Every detail is carefully planned for efficiency and purpose." },
-              { icon: Hammer, title: "Quality Construction", desc: "We ensure the highest standards in materials and craftsmanship." },
-              { icon: Leaf, title: "Timeless Spaces", desc: "Our designs are built to inspire today and remain relevant for generations." }
+              { icon: Lightbulb, title: "Design Atencioso", desc: "Combinamos criatividade e funcionalidade para criar espaços adaptados à sua visão." },
+              { icon: Compass, title: "Planejamento Inteligente", desc: "Cada detalhe é cuidadosamente planejado para eficiência e propósito." },
+              { icon: Hammer, title: "Construção de Qualidade", desc: "Garantimos os mais altos padrões em materiais e mão de obra." },
+              { icon: Leaf, title: "Espaços Atemporais", desc: "Nossos projetos são construídos para inspirar hoje e permanecer relevantes por gerações." }
             ].map((approach, index) => (
               <motion.div 
                 key={index} 
@@ -159,11 +159,11 @@ export default function Home() {
             className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 text-center"
           >
             {[
-              { icon: Building2, stat: "10+", label: "Years of Experience" },
-              { icon: CheckCircle2, stat: "250+", label: "Projects Completed" },
-              { icon: Users, stat: "98%", label: "Client Satisfaction" },
-              { icon: Award, stat: "20+", label: "Awards Won" },
-              { icon: Globe, stat: "5", label: "Countries Served" }
+              { icon: Building2, stat: "10+", label: "Anos de Experiência" },
+              { icon: CheckCircle2, stat: "250+", label: "Projetos Concluídos" },
+              { icon: Users, stat: "98%", label: "Satisfação do Cliente" },
+              { icon: Award, stat: "20+", label: "Prêmios Ganhos" },
+              { icon: Globe, stat: "5", label: "Países Atendidos" }
             ].map((item, idx) => (
               <motion.div key={idx} variants={fadeInUp} className="flex flex-col items-center">
                 <div className="text-[#7c5e43] mb-3">
@@ -181,8 +181,8 @@ export default function Home() {
       <section id="process" className="py-24 bg-[#111111] text-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-20">
-            <span className="text-xs uppercase tracking-[0.3em] text-[#7c5e43] font-bold block mb-3">Our Process</span>
-            <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white">From Concept to Creation</h2>
+            <span className="text-xs uppercase tracking-[0.3em] text-[#7c5e43] font-bold block mb-3">Nosso Processo</span>
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white">Do Conceito à Criação</h2>
             <div className="w-12 h-[2px] bg-[#7c5e43] mx-auto mt-4" />
           </div>
 
@@ -193,12 +193,12 @@ export default function Home() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-12 lg:gap-6 relative z-10">
               {[
-                { step: "01", icon: MessageSquare, title: "Consultation", desc: "Understanding your needs and vision." },
-                { step: "02", icon: PenTool, title: "Concept Design", desc: "Creating initial ideas and design concepts." },
-                { step: "03", icon: Layers, title: "Design Development", desc: "Refining the design with every detail." },
-                { step: "04", icon: HardHat, title: "Construction", desc: "Bringing the design to life with precision." },
-                { step: "05", icon: Key, title: "Project Handover", desc: "Delivering a space ready to enjoy." },
-                { step: "06", icon: HeartHandshake, title: "Ongoing Support", desc: "We're here for you, even after completion." }
+                { step: "01", icon: MessageSquare, title: "Consulta", desc: "Compreendendo suas necessidades e visão." },
+                { step: "02", icon: PenTool, title: "Design Conceitual", desc: "Criando ideias iniciais e conceitos de design." },
+                { step: "03", icon: Layers, title: "Desenvolvimento do Design", desc: "Refinando o design com cada detalhe." },
+                { step: "04", icon: HardHat, title: "Construção", desc: "Dando vida ao design com precisão." },
+                { step: "05", icon: Key, title: "Entrega do Projeto", desc: "Entregando um espaço pronto para desfrutar." },
+                { step: "06", icon: HeartHandshake, title: "Suporte Contínuo", desc: "Estamos aqui para você, mesmo após a conclusão." }
               ].map((proc, index) => (
                 <motion.div 
                   key={index}
@@ -238,11 +238,11 @@ export default function Home() {
               </div>
               <div className="flex flex-col leading-none">
                 <span className="font-bold text-base tracking-widest text-white">NEXARCH</span>
-                <span className="text-[9px] tracking-[0.25em] text-neutral-500 uppercase">Architects</span>
+                <span className="text-[9px] tracking-[0.25em] text-neutral-500 uppercase">Arquitetos</span>
               </div>
             </div>
             <p className="text-xs text-neutral-400 leading-relaxed">
-              We are a passionate team of architects and designers creating spaces that inspire and elevate everyday living.
+              Somos uma equipe apaixonada de arquitetos e designers criando espaços que inspiram e elevam a vida cotidiana.
             </p>
             <div className="flex items-center gap-3">
               {[Factory, MessageCircle, FaInstagram].map((Icon, idx) => (
@@ -255,9 +255,9 @@ export default function Home() {
 
           {/* Col 2: Quick Links */}
           <div className="lg:col-span-2 space-y-4">
-            <h4 className="text-xs uppercase tracking-widest text-[#7c5e43] font-bold">Quick Links</h4>
+            <h4 className="text-xs uppercase tracking-widest text-[#7c5e43] font-bold">Links Rápidos</h4>
             <ul className="space-y-2 text-xs text-neutral-400 font-medium">
-              {["Home", "About Us", "Projects", "Services", "Our Process", "Contact"].map((link) => (
+              {["Início", "Sobre Nós", "Projetos", "Serviços", "Nosso Processo", "Contato"].map((link) => (
                 <li key={link}><a href={`#${link.toLowerCase().replace(" ", "")}`} className="hover:text-white transition-colors">{link}</a></li>
               ))}
             </ul>
@@ -265,9 +265,9 @@ export default function Home() {
 
           {/* Col 3: Services */}
           <div className="lg:col-span-2 space-y-4">
-            <h4 className="text-xs uppercase tracking-widest text-[#7c5e43] font-bold">Services</h4>
+            <h4 className="text-xs uppercase tracking-widest text-[#7c5e43] font-bold">Serviços</h4>
             <ul className="space-y-2 text-xs text-neutral-400 font-medium">
-              {["Residential Architecture", "Commercial Architecture", "Interior Design", "Landscape Design", "Renovation"].map((service) => (
+              {["Arquitetura Residencial", "Arquitetura Comercial", "Design de Interiores", "Design de Paisagismo", "Renovação"].map((service) => (
                 <li key={service}><a href="#" className="hover:text-white transition-colors">{service}</a></li>
               ))}
             </ul>
@@ -275,7 +275,7 @@ export default function Home() {
 
           {/* Col 4: Contact Us */}
           <div className="lg:col-span-3 space-y-4">
-            <h4 className="text-xs uppercase tracking-widest text-[#7c5e43] font-bold">Contact Us</h4>
+            <h4 className="text-xs uppercase tracking-widest text-[#7c5e43] font-bold">Entre em Contato</h4>
             <ul className="space-y-3 text-xs text-neutral-400">
               <li className="flex items-center gap-3">
                 <Phone size={14} className="text-[#7c5e43]" />
@@ -287,11 +287,11 @@ export default function Home() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin size={14} className="text-[#7c5e43] mt-0.5" />
-                <span>123 Design Street,<br />New York, NY 10001</span>
+                <span>Rua do Design, 123,<br />São Paulo, SP 01000-000</span>
               </li>
               <li className="flex items-center gap-3">
                 <Clock size={14} className="text-[#7c5e43]" />
-                <span>Mon - Fri: 9AM - 6PM</span>
+                <span>Seg - Sex: 9h - 18h</span>
               </li>
             </ul>
           </div>
@@ -311,7 +311,7 @@ export default function Home() {
 
         {/* Bottom copyright */}
         <div className="max-w-7xl mx-auto px-6 pt-8 border-t border-neutral-900/60 text-center text-[11px] text-neutral-500 font-medium">
-          © 2026 NEXARCH Architects. All Rights Reserved.
+          © 2026 NEXARCH Arquitetos. Todos os Direitos Reservados.
         </div>
       </footer>
 
