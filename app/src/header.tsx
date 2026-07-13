@@ -1,12 +1,12 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import House from '@/images/house1.jpg'
 import Image from "next/image";
-const words = ["Designing", "Spaces."];
-const words2 = ["Building", "Legacies."];
+const words = ["Projetando", "Espaços."];
+const words2 = ["Construindo", "Legados."];
 
-const wordVariant = {
+const wordVariant: Variants = {
   hidden: { y: 60, opacity: 0 },
   visible: (i: number) => ({
     y: 0,
@@ -64,7 +64,7 @@ export default function Hero() {
           >
             <span className="block w-8 h-px bg-oak" />
             <span className="text-[10px] tracking-[0.3em] text-oak font-medium uppercase font-sans">
-              Architecture & Design
+              Arquitetura & Design
             </span>
           </motion.div>
 
@@ -120,8 +120,8 @@ export default function Hero() {
             className="mt-6 text-body-text font-sans font-normal leading-relaxed max-w-xs"
             style={{ fontSize: "clamp(0.85rem, 1.5vw, 0.95rem)" }}
           >
-            We create innovative, functional, and sustainable architecture that
-            inspires and stands the test of time.
+            Criamos arquitetura inovadora, funcional e sustentável que inspira e
+            resiste ao teste do tempo.
           </motion.p>
 
           {/* CTA */}
@@ -138,7 +138,7 @@ export default function Hero() {
               transition={{ duration: 0.25 }}
               className="group inline-flex items-center gap-4 bg-oak text-sand text-[11px] tracking-[0.22em] font-semibold font-sans py-4 px-8 uppercase cursor-pointer"
             >
-              VIEW OUR WORK
+              VEJA NOSSO TRABALHO
               <motion.span
                 className="text-sand/80 text-base leading-none"
                 initial={{ x: 0 }}

@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 
-const navLinks = ["HOME", "ABOUT", "PROJECTS", "SERVICES", "PROCESS", "CONTACT"];
+const navLinks = ["INÍCIO", "SOBRE", "PROJETOS", "SERVIÇOS", "PROCESSO", "CONTATO"];
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -40,7 +40,7 @@ export default function Navbar() {
               NEXARCH
             </span>
             <span className="text-[9px] tracking-[0.25em] text-oak font-sans font-medium uppercase mt-0.5">
-              ARCHITECTS
+              ARQUITETOS
             </span>
           </div>
         </motion.div>
@@ -62,13 +62,13 @@ export default function Navbar() {
               <a
                 href="#"
                 className={`text-[11px] tracking-[0.18em] font-medium font-sans transition-colors duration-200 relative group ${
-                  link === "HOME"
+                  link === "INÍCIO"
                     ? "text-espresso"
                     : "text-espresso/60 hover:text-espresso"
                 }`}
               >
                 {link}
-                {link === "HOME" && (
+                {link === "INÍCIO" && (
                   <span className="absolute -bottom-1.5 left-0 w-full h-[2px] bg-oak rounded-full" />
                 )}
                 <span className="absolute -bottom-1.5 left-0 w-0 h-[2px] bg-oak/60 rounded-full transition-all duration-300 group-hover:w-full" />
@@ -92,7 +92,7 @@ export default function Navbar() {
             className="inline-block bg-espresso text-sand text-[11px] tracking-[0.2em] font-semibold font-sans py-3 px-6 uppercase cursor-pointer"
             style={{ letterSpacing: "0.18em" }}
           >
-            GET IN TOUCH
+            ENTRE EM CONTATO
           </motion.a>
         </motion.div>
 
@@ -138,7 +138,7 @@ export default function Navbar() {
             href="#"
             className="mt-2 inline-block bg-espresso text-sand text-[11px] tracking-[0.18em] font-semibold text-center py-3 px-6 uppercase"
           >
-            GET IN TOUCH
+            ENTRE EM CONTATO
           </a>
         </div>
       </motion.div>

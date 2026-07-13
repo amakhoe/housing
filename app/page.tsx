@@ -2,16 +2,16 @@
 
 import React, { useState } from "react";
 import House from '@/images/house2 (2).jpg'
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import { 
   Menu, X, Lightbulb, Compass, Hammer, Leaf, 
   Building2, CheckCircle2, Award, Globe, Users,
   MessageSquare, PenTool, Layers, HardHat, Key, HeartHandshake,
-  Phone, Mail, MapPin, Clock, FaFacebook, FaInstagram, FaLinkedin,
+  Phone, Mail, MapPin, Clock,
   Factory,
   MessageCircle,
-  Birdhouse
 } from "lucide-react";
+import { FaFacebook, FaInstagram } from "react-icons/fa";
 import Image from "next/image";
 import Hero from "./src/header";
 import FeaturedProject from "./src/Featured";
@@ -25,12 +25,12 @@ const colors = {
 };
 
 // Framer Motion Animation Variants
-const fadeInUp = {
+const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
 };
 
-const staggerContainer = {
+const staggerContainer: Variants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
@@ -245,7 +245,7 @@ export default function Home() {
               We are a passionate team of architects and designers creating spaces that inspire and elevate everyday living.
             </p>
             <div className="flex items-center gap-3">
-              {[Factory, MessageCircle, Birdhouse].map((Icon, idx) => (
+              {[Factory, MessageCircle, FaInstagram].map((Icon, idx) => (
                 <a key={idx} href="#" className="w-8 h-8 rounded-full border border-neutral-800 flex items-center justify-center text-neutral-400 hover:text-white hover:border-white transition-colors">
                   <Icon size={14} />
                 </a>

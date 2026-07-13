@@ -22,14 +22,18 @@ export default function FeaturedProject() {
         animate={isInView ? { opacity: 1, x: 0 } : {}}
         transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
       >
-        <Image
-          className="w-full h-full bg-cover bg-center"
-          src={House}
-          alt="House"
+        <motion.div
+          className="w-full h-full"
           initial={{ scale: 1.07 }}
           animate={isInView ? { scale: 1 } : {}}
           transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
-        />
+        >
+          <Image
+            className="w-full h-full object-cover"
+            src={House}
+            alt="House"
+          />
+        </motion.div>
       </motion.div>
 
       {/* ── Right: Content ── */}
@@ -46,7 +50,7 @@ export default function FeaturedProject() {
             className="text-[10px] tracking-[0.28em] font-medium uppercase mb-4"
             style={{ color: "#9B8E82" }}
           >
-            Featured Project
+            Projeto em Destaque
           </motion.p>
 
           {/* Headline */}
@@ -59,7 +63,7 @@ export default function FeaturedProject() {
               fontSize: "clamp(1.6rem, 2.8vw, 2.4rem)",
             }}
           >
-            Modern Living Redefined
+            Vida Moderna Redefinida
           </motion.h2>
 
           {/* Body */}
@@ -73,8 +77,8 @@ export default function FeaturedProject() {
               fontSize: "clamp(0.82rem, 1.3vw, 0.93rem)",
             }}
           >
-            A seamless blend of modern architecture and natural surroundings.
-            Designed for comfort, built for life.
+            Uma fusão perfeita de arquitetura moderna e ambiente natural.
+            Projetado para o conforto, construído para a vida.
           </motion.p>
 
           {/* CTA Button */}
@@ -99,7 +103,7 @@ export default function FeaturedProject() {
                 backgroundColor: "transparent",
               }}
             >
-              Explore Project
+              Explorar Projeto
               <motion.span
                 animate={{ x: 0 }}
                 whileHover={{ x: 4 }}
